@@ -1,0 +1,8 @@
+{
+  "name": "AV TechShare Pro",
+  "description": "A comprehensive technical sharing platform for the Audiovisual (AV) industry, featuring training videos, brand resource databases, course registrations, and an AI-powered technical Q&A assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
